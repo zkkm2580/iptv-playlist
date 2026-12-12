@@ -51,6 +51,8 @@ https://streamer1.connectto.com/HIGHVISION_WEB_1205/tracks-v1a1/mono.m3u8
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Hudhud TV
 http://63b03f7689049.streamlock.net:1935/live/17/playlist.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-logo="" group-title="Undefined",Imam Hussein TV 1 (1080p) [Not 24/7]
+https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-id="IRIB5.ir" tvg-logo="" group-title="Undefined",IRIB5 (540p)
 https://live.aionet.ir/hls/tv5/tv5.m3u8
 #EXTINF:-1 tvg-id="JawharaFM.jo" tvg-logo="" group-title="Undefined",Jawhara FM (720p) [Not 24/7]
