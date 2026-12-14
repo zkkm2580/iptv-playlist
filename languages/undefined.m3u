@@ -12257,7 +12257,7 @@ https://ythls.armelin.one/channel/UC8iN-WKPu820ve-4t9NxHRw.m3u8
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
 #EXTINF:-1 tvg-id="NingTV.la" tvg-logo="" group-title="Entertainment",Ning TV (720p)
 https://livefta.malimarcdn.com/ftaedge00/ningtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="NinhThuanTV.vn" tvg-logo="" group-title="General",Ninh Thuan TV (720p)
+#EXTINF:-1 tvg-id="NinhThuanTV.vn" tvg-logo="" group-title="Undefined",Ninh Thuan TV (720p)
 https://60acee235f4d5.streamlock.net/live/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-logo="" group-title="Undefined",Nippon TV (540p) [Not 24/7]
 https://ntv4.mov3.co/hls/ntv.m3u8
