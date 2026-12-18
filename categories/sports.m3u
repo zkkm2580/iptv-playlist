@@ -412,6 +412,10 @@ https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-logo="" group-title="Sports",TRT Spor Yildiz (1080p) [Geo-blocked]
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TUDN.us" tvg-logo="" group-title="Sports",TUDN
+https://dai.google.com/linear/hls/event/LKaz-eTgQvawHshATl-Qdw/master.m3u8
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-logo="" group-title="Sports",TUDN México (540p)
+http://190.61.102.67:2000/play/a08j/index.m3u8
 #EXTINF:-1 tvg-id="TurfMovil.cl" tvg-logo="" group-title="Sports",Turf Movil (720p)
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-id="TurkmenistanSport.tm" tvg-logo="" group-title="Sports",Türkmenistan Sport (406p) [Not 24/7]

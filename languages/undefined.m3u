@@ -19120,9 +19120,9 @@ https://solo.disfrutaenlared.com:1936/tutv/tutv/playlist.m3u8
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Tubi Originals (720p) [Geo-blocked]
 https://apollo.production-public.tubi.io/live/tubi-originals.m3u8
-#EXTINF:-1 tvg-id="TUDN.us" tvg-logo="" group-title="Undefined",TUDN
+#EXTINF:-1 tvg-id="TUDN.us" tvg-logo="" group-title="Sports",TUDN
 https://dai.google.com/linear/hls/event/LKaz-eTgQvawHshATl-Qdw/master.m3u8
-#EXTINF:-1 tvg-id="TUDN.mx" tvg-logo="" group-title="Undefined",TUDN México (540p)
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-logo="" group-title="Sports",TUDN México (540p)
 http://190.61.102.67:2000/play/a08j/index.m3u8
 #EXTINF:-1 tvg-id="TulipTVYouTube.jp" tvg-logo="" group-title="Undefined",Tulip TV (Youtube) (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCk4bgav5X0rlbGefFnPcuoQ.m3u8
