@@ -80,12 +80,12 @@ Same thing, but split up into separate files:
     <tr><td>Science</td><td align="right">27</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/science.m3u</code></td></tr>
     <tr><td>Series</td><td align="right">133</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/series.m3u</code></td></tr>
     <tr><td>Shop</td><td align="right">97</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/shop.m3u</code></td></tr>
-    <tr><td>Sports</td><td align="right">230</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/sports.m3u</code></td></tr>
+    <tr><td>Sports</td><td align="right">232</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/sports.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">41</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/travel.m3u</code></td></tr>
     <tr><td>Weather</td><td align="right">11</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/weather.m3u</code></td></tr>
     <tr><td>Woman</td><td align="right">0</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/woman.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/xxx.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">4740</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/undefined.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">4738</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
