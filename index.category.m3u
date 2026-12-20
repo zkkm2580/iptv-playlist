@@ -974,6 +974,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60
 https://194270.global.ssl.fastly.net/63b43410861d94a9eee067fb/live_947330308dd911edb85c8181cb9b11a8/index.m3u8
 #EXTINF:-1 tvg-id="LawCrime.us" tvg-logo="" group-title="Documentary",Law & Crime (720p)
 https://lawcrime.s.llnwi.net/h72/lawcrimech2/playlist_scte.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-logo="" group-title="Documentary",Love Nature (1080p)
+https://aegis-cloudfront-1.tubi.video/dc8bda97-ce9e-4091-b4e8-11254dea4da6/playlist.m3u8
 #EXTINF:-1 tvg-id="N24Doku.de" tvg-logo="" group-title="Documentary",N24 Doku
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60080e8a4bf36000076a81b1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84ae2b55-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=39199e43-689e-4f83-9f74-b89605373bf0
 #EXTINF:-1 tvg-id="NationalGeographic.fi" tvg-logo="" group-title="Documentary",National Geographic (Finland) (720p)
@@ -1036,6 +1038,8 @@ https://content.uplynk.com/channel/b468fd41b60840579668c42c096a4103.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TrustTV.ng" tvg-logo="" group-title="Documentary",Trust TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCTlqstA2Wrt4fimd_VWKr8g.m3u8
+#EXTINF:-1 tvg-id="VICETV.us" tvg-logo="" group-title="Documentary",Vice East
+https://d2do1g43aq7264.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="vijuExplore.ru" tvg-logo="" group-title="Documentary" user-agent="ExoPlayer2/2.37",viju Explore
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://edge02.odtv.az/o5/viasatexporer/playlist.m3u8
@@ -5606,6 +5610,8 @@ https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1 tvg-id="Primavera15.pe" tvg-logo="" group-title="General",Primavera 15 (720p)
 https://stmv.streamingvip.click/primaveratv/primaveratv/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-logo="" group-title="General",Prime Asia TV (1080p)
+http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="PrimeMedia.et" tvg-logo="" group-title="General",Prime Media (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCsSQyY8qqoyImIYFmz1uyDw.m3u8
 #EXTINF:-1 tvg-id="PrimerTV.br" tvg-logo="" group-title="General",Primer TV (1080p)
@@ -7170,6 +7176,8 @@ https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 https://per01-lim01.servidor.stream/usiltv/index.m3u8
 #EXTINF:-1 tvg-id="UTV.ke" tvg-logo="" group-title="General",UTV (240p) [Not 24/7]
 https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
+#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-logo="" group-title="General",Uvagut TV (1080p)
+https://dee7mwgg9dzvl.cloudfront.net/hls/uvagut/playlist.m3u8
 #EXTINF:-1 tvg-id="V6AH.fm" tvg-logo="" group-title="General",V6AH (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC103DbQcwFPuaCF4pleV7rw.m3u8
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-logo="" group-title="General",V+ TVI (720p) [Not 24/7]
@@ -7561,6 +7569,8 @@ https://st1-allplay-uz.b-cdn.net/3/iptv-58/index.m3u8
 https://brat-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-logo="" group-title="Kids",BRTV Kaku Childrens Channel
 http://49.113.179.174:4022/udp/238.125.2.216:5140
+#EXTINF:-1 tvg-id="Caillou.fr" tvg-logo="" group-title="Kids",Caillou
+https://dhx-caillou-1-es.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CampSpoopy.us" tvg-logo="" group-title="Kids",Camp Spoopy (576p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 #EXTINF:-1 tvg-id="Canal9.ni" tvg-logo="" group-title="Kids",Canal 9 (480p) [Not 24/7]
@@ -12254,8 +12264,6 @@ https://1111296894.rsc.cdn77.org/LS-ATL-56868-1/index.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00861-terninternation-introublenz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="ItalianFishingTV.it" tvg-logo="" group-title="Outdoor",Italian Fishing TV
 https://itftv-italianfishingtv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-logo="" group-title="Outdoor",Love Nature (1080p)
-https://aegis-cloudfront-1.tubi.video/dc8bda97-ce9e-4091-b4e8-11254dea4da6/playlist.m3u8
 #EXTINF:-1 tvg-id="OutdoorAmerica.us" tvg-logo="" group-title="Outdoor",Outdoor America (720p)
 https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxoutdooramerica/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-logo="" group-title="Outdoor",Outdoor Channel
@@ -16067,8 +16075,6 @@ https://cafetradehls.wns.live/hls/stream.m3u8
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-id="CahayaTVBanten.id" tvg-logo="" group-title="Undefined",Cahaya Banten TV (720p) [Not 24/7]
 https://wowza.convergen.co/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Caillou.fr" tvg-logo="" group-title="Undefined",Caillou
-https://dhx-caillou-1-es.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CTV.us" tvg-logo="" group-title="Undefined",Calabasas Channel (480p)
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8
 #EXTINF:-1 tvg-id="CalchaquiTV.ar" tvg-logo="" group-title="Undefined",Calchaquí TV (480p)
@@ -19778,8 +19784,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65ef002b4e01740008d2d5c1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc85ef54-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=65564500-bca6-43f9-8ba2-3e750e3d2523
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",PRIDEtv
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65ef002b4e01740008d2d5c1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84af15b2-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=71c50db3-cdb3-4851-8f6a-c9adb2a77fb1
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-logo="" group-title="Undefined",Prime Asia TV (1080p)
-http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="Primocanale.it" tvg-logo="" group-title="Undefined",Primocanale (1080p) [Not 24/7]
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Prodotel TV (720p)
@@ -22661,8 +22665,6 @@ https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
 https://uskudarunv.mediatriple.net/uskudarunv/uskudar1/playlist.m3u8
 #EXTINF:-1 tvg-id="UUTV2.tr" tvg-logo="" group-title="Undefined",ÜÜ TV Üsküdar Üniversitesi TV (1080p) [Not 24/7]
 https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8
-#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-logo="" group-title="Undefined",Uvagut TV (1080p)
-https://dee7mwgg9dzvl.cloudfront.net/hls/uvagut/playlist.m3u8
 #EXTINF:-1 tvg-id="V2BEATTV.uk" tvg-logo="" group-title="Undefined",V2BEAT (720p) [Not 24/7]
 https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-id="VTV.tr" tvg-logo="" group-title="Undefined",V TV (720p)
@@ -22737,8 +22739,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d
 https://stmv5.livecastv.com/manualtman/manualtman/playlist.m3u8
 #EXTINF:-1 tvg-id="ViaMatele.fr" tvg-logo="" group-title="Undefined",ViàMatélé (1080p)
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
-#EXTINF:-1 tvg-id="VICETV.us" tvg-logo="" group-title="Undefined",Vice East
-https://d2do1g43aq7264.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Victorious
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e8b5e43f294f8000793c3d7/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=1b218262-4b81-11ef-a8ac-e146e4e7be02&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=42b72c59-dd76-43ab-b435-b2cd12dd6ed1
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Victorious

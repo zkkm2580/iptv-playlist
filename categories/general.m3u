@@ -3073,6 +3073,8 @@ https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1 tvg-id="Primavera15.pe" tvg-logo="" group-title="General",Primavera 15 (720p)
 https://stmv.streamingvip.click/primaveratv/primaveratv/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-logo="" group-title="General",Prime Asia TV (1080p)
+http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="PrimeMedia.et" tvg-logo="" group-title="General",Prime Media (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCsSQyY8qqoyImIYFmz1uyDw.m3u8
 #EXTINF:-1 tvg-id="PrimerTV.br" tvg-logo="" group-title="General",Primer TV (1080p)
@@ -4637,6 +4639,8 @@ https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 https://per01-lim01.servidor.stream/usiltv/index.m3u8
 #EXTINF:-1 tvg-id="UTV.ke" tvg-logo="" group-title="General",UTV (240p) [Not 24/7]
 https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
+#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-logo="" group-title="General",Uvagut TV (1080p)
+https://dee7mwgg9dzvl.cloudfront.net/hls/uvagut/playlist.m3u8
 #EXTINF:-1 tvg-id="V6AH.fm" tvg-logo="" group-title="General",V6AH (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC103DbQcwFPuaCF4pleV7rw.m3u8
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-logo="" group-title="General",V+ TVI (720p) [Not 24/7]
