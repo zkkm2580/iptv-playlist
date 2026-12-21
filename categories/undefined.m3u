@@ -995,8 +995,6 @@ https://cdn.igocast.com/channel1_hls/channel1_master.m3u8
 https://vivo.solumedia.com:19360/bvconline/bvconline.m3u8
 #EXTINF:-1 tvg-id="BX1.be" tvg-logo="" group-title="Undefined",BX1 (720p) [Not 24/7]
 https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
-#EXTINF:-1 tvg-id="BYUTV.us" tvg-logo="" group-title="Undefined",BYU TV (720p)
-https://content.uplynk.com/channel/2f29cb20fcb74f68a85c38b99ca384bc.m3u8
 #EXTINF:-1 tvg-id="C8.fr" tvg-logo="" group-title="Undefined",C8 (1080p) [Geo-blocked]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/c8.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",C'est pas sorcier
@@ -5291,12 +5289,8 @@ https://cdn.igocast.com/channel9_hls/channel9_master.m3u8
 https://250weu.bozztv.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
 #EXTINF:-1 tvg-id="KCKSLD7.us" tvg-logo="" group-title="Undefined",Rev'n (KCKS-LD7) (480p)
 https://cdn.igocast.com/channel7_hls/channel7_master.m3u8
-#EXTINF:-1 tvg-id="Revolt.us" tvg-logo="" group-title="Undefined",Revolt (1080p)
-https://livetv-fa.tubi.video/revolt/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Revry Europe (Frequency backend)
 https://revry-revry-3-eu.rakuten.wurl.tv/dist/wurl-rakuten/5/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="RFDTV.us" tvg-logo="" group-title="Undefined",RFD-TV
-https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",RFI
 https://ythls.armelin.one/channel/UCm4fSpMpPIZ9z6KHoezLUAg.m3u8
 #EXTINF:-1 tvg-id="RFM.sn" tvg-logo="" group-title="Undefined",RFM (720p)
@@ -6287,8 +6281,6 @@ https://tbs5.mov3.co/hls/tbs.m3u8
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TCI.it" tvg-logo="" group-title="Undefined",TCI (1080p)
 https://tbn-jw.cdn.vustreams.com/live/tci/live.isml/2b7d53c5-b504-4d26-b25f-a70deb8d0faf.m3u8
-#EXTINF:-1 tvg-id="TCT.us" tvg-logo="" group-title="Undefined",TCT Network (720p)
-https://cdn.herringnetwork.com/80A4DFF/n1.herringnetwork.com/live2/tct_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TebeSud.fr" tvg-logo="" group-title="Undefined",TébéSud (1080p)
 https://start-2.direct.live/hls/tebesud.m3u8
 #EXTINF:-1 tvg-id="TechStorm.sg" tvg-logo="" group-title="Undefined",Tech Storm (720p) [Geo-blocked]
@@ -7189,8 +7181,6 @@ https://ythls.armelin.one/channel/UC5-IOBnk-mFdQgKS-niajYg.m3u8
 https://media1.tvnatura.cz/live_out/1/live.m3u8
 #EXTINF:-1 tvg-id="TVNoe.cz" tvg-logo="" group-title="Undefined",TV NOE (720p)
 https://n105.quickmedia.tv/noe-abr/noe-abr/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="TVOne.us" tvg-logo="" group-title="Undefined",TV One (1080p)
-https://apollo.production-public.tubi.io/live/ac-tv-one.m3u8
 #EXTINF:-1 tvg-id="TVOost.be" tvg-logo="" group-title="Undefined",TV Oost (1080p) [Not 24/7]
 https://live.zendzend.com/streams/29375_399410/playlist.m3u8
 #EXTINF:-1 tvg-id="TVOpoja.xk" tvg-logo="" group-title="Undefined",TV Opoja (720p) [Not 24/7]
@@ -8093,8 +8083,6 @@ https://apollo.production-public.tubi.io/live/ac-womens-sports-network-canada.m3
 https://ythls.armelin.one/channel/UCn7CnwFDT3wXBE3xqQm5riQ.m3u8
 #EXTINF:-1 tvg-id="WorkpointTV.th" tvg-logo="" group-title="Undefined",Workpoint 23
 http://appdootv2.dootvde.com:1935/live/50016_workpoint_tv.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldHarvestTV.us" tvg-logo="" group-title="Undefined",World Harvest TV (360p)
-https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",World Poker Tour
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ad9b7aae738977e2c312132/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=1b21a974-4b81-11ef-a8ac-e146e4e7be02&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=97bdb4b6-f530-4173-966d-19421ac303a0
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",World Poker Tour
@@ -8224,8 +8212,6 @@ https://live.ybtvyun.com/video/s10006-ff4eb5dba33d/index.m3u8
 https://vo-live.cdb.cdn.orange.com/Content/Channel/YASSportsChannel/HLS/index.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-logo="" group-title="Undefined",Yemen Today TV (480p)
 https://video.yementdy.tv/hls/yementoday.m3u8
-#EXTINF:-1 tvg-id="YesNetwork.us" tvg-logo="" group-title="Undefined",Yes Network
-http://fl2.moveonjoy.com/YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="YicaiTV.cn" tvg-logo="" group-title="Undefined",Yicai TV
 http://49.113.179.174:4022/udp/238.125.0.165:5140
 #EXTINF:-1 tvg-id="YleTV1.fi" tvg-logo="" group-title="Undefined",YLE TV 1 (1080p) [Geo-blocked]

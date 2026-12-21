@@ -891,6 +891,8 @@ https://eu1.vectromdigital.com:1936/redmusic/redmusic/playlist.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="RetroPlus.cl" tvg-logo="" group-title="Music",Retro Plus HD (720p)
 https://video06.logicahost.com.br/retroplustv/retroplustv/playlist.m3u8
+#EXTINF:-1 tvg-id="Revolt.us" tvg-logo="" group-title="Music",Revolt (1080p)
+https://livetv-fa.tubi.video/revolt/playlist.m3u8
 #EXTINF:-1 tvg-id="RewindTV.cl" tvg-logo="" group-title="Music",Rewind TV (720p) [Not 24/7]
 https://tls.cdnz.cl/rewindtv/rewindtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Reyali.co" tvg-logo="" group-title="Music",Reyali (614p)

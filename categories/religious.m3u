@@ -245,6 +245,8 @@ https://goliveafrica.media:9998/live/638da5440743c/index.m3u8
 https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 #EXTINF:-1 tvg-id="BXInspire.us" tvg-logo="" group-title="General;Religious",BX Inspire (720p)
 https://reflect-stream-bronxnet.cablecast.tv/live-18/live/live.m3u8
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-logo="" group-title="Family;Religious",BYU TV (720p)
+https://content.uplynk.com/channel/2f29cb20fcb74f68a85c38b99ca384bc.m3u8
 #EXTINF:-1 tvg-id="Cchannel.kr" tvg-logo="" group-title="Religious",C Channel (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC9Ac9DjBEmNqjAYxf8V1HPA.m3u8
 #EXTINF:-1 tvg-id="Canal13Jujuy.ar" tvg-logo="" group-title="Religious",Canal 13 Jujuy TV (720p)
@@ -1353,6 +1355,8 @@ http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 #EXTINF:-1 tvg-id="TBNInspire.us" tvg-logo="" group-title="Religious",TBN Inspire (720p)
 https://tbn-jw.cdn.vustreams.com/live/inspire/live.isml/.m3u8
+#EXTINF:-1 tvg-id="TCT.us" tvg-logo="" group-title="Religious",TCT Network (720p)
+https://cdn.herringnetwork.com/80A4DFF/n1.herringnetwork.com/live2/tct_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-logo="" group-title="Religious",TDV TV (240p)
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleLouange.ht" tvg-logo="" group-title="Religious",Tele Louange (1080p)
@@ -1535,6 +1539,8 @@ http://157.245.196.186/live/livestream.m3u8
 https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8
 #EXTINF:-1 tvg-id="WLMB.us" tvg-logo="" group-title="Religious",WLMB
 https://hls-live-media.cdn01.net/default/stream_10327.m3u8?source=othersites
+#EXTINF:-1 tvg-id="WorldHarvestTV.us" tvg-logo="" group-title="Religious",World Harvest TV (360p)
+https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WRMTV.tz" tvg-logo="" group-title="Religious",WRM TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCxIKRWSaLH40f6BLaHakg2w.m3u8
 #EXTINF:-1 tvg-id="YadahTV.zw" tvg-logo="" group-title="Religious",Yadah TV (576p) [Not 24/7]

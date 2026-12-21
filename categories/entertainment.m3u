@@ -908,6 +908,8 @@ https://marine2.miplay.cl/tateti/playlist.m3u8
 https://stream.agatin.hr:3727/live/tvnovalive.m3u8
 #EXTINF:-1 tvg-id="TVNovaPlay.br" tvg-logo="" group-title="Entertainment",TV Nova Play (480p)
 https://srv4.zcast.com.br/tvnovaplay/tvnovaplay/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOne.us" tvg-logo="" group-title="Entertainment",TV One (1080p)
+https://apollo.production-public.tubi.io/live/ac-tv-one.m3u8
 #EXTINF:-1 tvg-id="TVPontadoSeixas.br" tvg-logo="" group-title="Entertainment",TV Ponta do Seixas (720p)
 https://livefocamundo.com:8081/tvpontadoseixascanal9/index.m3u8
 #EXTINF:-1 tvg-id="TVPop.cl" tvg-logo="" group-title="Entertainment",TV Pop (720p)
