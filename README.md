@@ -72,11 +72,11 @@ Same thing, but split up into separate files:
     <tr><td>Lifestyle</td><td align="right">87</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Movies</td><td align="right">224</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/movies.m3u</code></td></tr>
     <tr><td>Music</td><td align="right">649</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/music.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">957</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/news.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">956</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/news.m3u</code></td></tr>
     <tr><td>Outdoor</td><td align="right">49</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/outdoor.m3u</code></td></tr>
     <tr><td>Public</td><td align="right">34</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/public.m3u</code></td></tr>
     <tr><td>Relax</td><td align="right">4</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/relax.m3u</code></td></tr>
-    <tr><td>Religious</td><td align="right">785</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/religious.m3u</code></td></tr>
+    <tr><td>Religious</td><td align="right">784</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/religious.m3u</code></td></tr>
     <tr><td>Science</td><td align="right">27</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/science.m3u</code></td></tr>
     <tr><td>Series</td><td align="right">133</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/series.m3u</code></td></tr>
     <tr><td>Shop</td><td align="right">97</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/shop.m3u</code></td></tr>
@@ -85,7 +85,7 @@ Same thing, but split up into separate files:
     <tr><td>Weather</td><td align="right">11</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/weather.m3u</code></td></tr>
     <tr><td>Woman</td><td align="right">0</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/woman.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/xxx.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">4727</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/undefined.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">4729</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
@@ -216,8 +216,8 @@ Same thing, but split up into separate files:
     <tr><td>🇸🇬 Singapore</td><td align="right">1</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/sg.m3u</code></td></tr>
     <tr><td>🇸🇮 Slovenia</td><td align="right">1</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/si.m3u</code></td></tr>
     <tr><td>🇸🇴 Somalia</td><td align="right">1</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/so.m3u</code></td></tr>
-    <tr><td>🇿🇦 South Africa</td><td align="right">3</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/za.m3u</code></td></tr>
-    <tr><td>🇰🇷 South Korea</td><td align="right">2</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/kr.m3u</code></td></tr>
+    <tr><td>🇿🇦 South Africa</td><td align="right">4</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/za.m3u</code></td></tr>
+    <tr><td>🇰🇷 South Korea</td><td align="right">3</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/kr.m3u</code></td></tr>
     <tr><td>🇪🇸 Spain</td><td align="right">54</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/es.m3u</code></td></tr>
     <tr><td>🇸🇪 Sweden</td><td align="right">13</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/se.m3u</code></td></tr>
     <tr><td>🇨🇭 Switzerland</td><td align="right">234</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/ch.m3u</code></td></tr>
@@ -228,7 +228,7 @@ Same thing, but split up into separate files:
     <tr><td>🇺🇦 Ukraine</td><td align="right">1</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/ua.m3u</code></td></tr>
     <tr><td>🇦🇪 United Arab Emirates</td><td align="right">6</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/ae.m3u</code></td></tr>
     <tr><td>🇬🇧 United Kingdom</td><td align="right">59</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/uk.m3u</code></td></tr>
-    <tr><td>🇺🇸 United States</td><td align="right">845</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/us.m3u</code></td></tr>
+    <tr><td>🇺🇸 United States</td><td align="right">846</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/us.m3u</code></td></tr>
     <tr><td>🇻🇪 Venezuela</td><td align="right">1</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/ve.m3u</code></td></tr>
     <tr><td>🇻🇳 Vietnam</td><td align="right">6</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/countries/vn.m3u</code></td></tr>
   </tbody>
@@ -256,11 +256,11 @@ Same thing, but split up into separate files:
     <tr><th align="left">Region</th><th align="left">Channels</th><th align="left">Playlist</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">Africa</td><td align="right">22</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/afr.m3u</code></td></tr>
-    <tr><td align="left">Americas</td><td align="right">1306</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/amer.m3u</code></td></tr>
+    <tr><td align="left">Africa</td><td align="right">23</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/afr.m3u</code></td></tr>
+    <tr><td align="left">Americas</td><td align="right">1307</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/amer.m3u</code></td></tr>
     <tr><td align="left">Arab world</td><td align="right">32</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/arab.m3u</code></td></tr>
-    <tr><td align="left">Asia</td><td align="right">734</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/asia.m3u</code></td></tr>
-    <tr><td align="left">Asia-Pacific</td><td align="right">670</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/apac.m3u</code></td></tr>
+    <tr><td align="left">Asia</td><td align="right">735</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/asia.m3u</code></td></tr>
+    <tr><td align="left">Asia-Pacific</td><td align="right">671</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/apac.m3u</code></td></tr>
     <tr><td align="left">Association of Southeast Asian Nations</td><td align="right">51</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/asean.m3u</code></td></tr>
     <tr><td align="left">Balkan</td><td align="right">23</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/balkan.m3u</code></td></tr>
     <tr><td align="left">Benelux</td><td align="right">19</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/benelux.m3u</code></td></tr>
@@ -271,9 +271,9 @@ Same thing, but split up into separate files:
     <tr><td align="left">Central Europe</td><td align="right">613</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ceu.m3u</code></td></tr>
     <tr><td align="left">Commonwealth of Independent States</td><td align="right">67</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/cis.m3u</code></td></tr>
     <tr><td align="left">East Africa</td><td align="right">4</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/eaf.m3u</code></td></tr>
-    <tr><td align="left">East Asia</td><td align="right">543</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/eas.m3u</code></td></tr>
+    <tr><td align="left">East Asia</td><td align="right">544</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/eas.m3u</code></td></tr>
     <tr><td align="left">Europe</td><td align="right">1311</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/eur.m3u</code></td></tr>
-    <tr><td align="left">Europe, the Middle East and Africa</td><td align="right">1368</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/emea.m3u</code></td></tr>
+    <tr><td align="left">Europe, the Middle East and Africa</td><td align="right">1369</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/emea.m3u</code></td></tr>
     <tr><td align="left">European Union</td><td align="right">937</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/eu.m3u</code></td></tr>
     <tr><td align="left">Gulf Cooperation Council</td><td align="right">9</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/gcc.m3u</code></td></tr>
     <tr><td align="left">Hispanic America</td><td align="right">161</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/hispam.m3u</code></td></tr>
@@ -283,21 +283,21 @@ Same thing, but split up into separate files:
     <tr><td align="left">Middle East</td><td align="right">50</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/mideast.m3u</code></td></tr>
     <tr><td align="left">Middle East and North Africa</td><td align="right">58</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/mena.m3u</code></td></tr>
     <tr><td align="left">Nordics</td><td align="right">26</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/nord.m3u</code></td></tr>
-    <tr><td align="left">North America</td><td align="right">1244</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/noram.m3u</code></td></tr>
-    <tr><td align="left">Northern America</td><td align="right">1113</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/nam.m3u</code></td></tr>
+    <tr><td align="left">North America</td><td align="right">1245</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/noram.m3u</code></td></tr>
+    <tr><td align="left">Northern America</td><td align="right">1114</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/nam.m3u</code></td></tr>
     <tr><td align="left">Northern Europe</td><td align="right">28</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/neu.m3u</code></td></tr>
     <tr><td align="left">Oceania</td><td align="right">46</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/oce.m3u</code></td></tr>
     <tr><td align="left">South America</td><td align="right">62</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/southam.m3u</code></td></tr>
     <tr><td align="left">South Asia</td><td align="right">38</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/sas.m3u</code></td></tr>
     <tr><td align="left">Southeast Asia</td><td align="right">51</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/sea.m3u</code></td></tr>
-    <tr><td align="left">Southern Africa</td><td align="right">4</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/saf.m3u</code></td></tr>
+    <tr><td align="left">Southern Africa</td><td align="right">5</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/saf.m3u</code></td></tr>
     <tr><td align="left">Southern Europe</td><td align="right">207</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ser.m3u</code></td></tr>
-    <tr><td align="left">Sub-Saharan Africa</td><td align="right">12</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ssa.m3u</code></td></tr>
-    <tr><td align="left">United Nations</td><td align="right">3325</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/un.m3u</code></td></tr>
+    <tr><td align="left">Sub-Saharan Africa</td><td align="right">13</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ssa.m3u</code></td></tr>
+    <tr><td align="left">United Nations</td><td align="right">3328</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/un.m3u</code></td></tr>
     <tr><td align="left">West Africa</td><td align="right">1</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/waf.m3u</code></td></tr>
     <tr><td align="left">West Asia</td><td align="right">62</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/was.m3u</code></td></tr>
     <tr><td align="left">Western Europe</td><td align="right">1002</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/wer.m3u</code></td></tr>
-    <tr><td align="left">Worldwide</td><td align="right">3354</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ww.m3u</code></td></tr>
+    <tr><td align="left">Worldwide</td><td align="right">3357</td><td align="left" nowrap><code>https://zkkm2580.github.io/iptv-playlist/regions/ww.m3u</code></td></tr>
   </tbody>
 </table>
 
