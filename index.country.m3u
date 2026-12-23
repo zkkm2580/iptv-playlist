@@ -4173,10 +4173,14 @@ https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-de
 https://origin3.afxp.telemedia.co.za/PremiumFree/gospellife/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithTV.za" tvg-logo="" group-title="South Africa",Faith TV (576p)
 https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="GODTVAfrica.za" tvg-logo="" group-title="South Africa",GOD TV Africa (576p)
+https://webstreaming.viewmedia.tv/web_006/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveworldSAT.za" tvg-logo="" group-title="South Africa",LoveworldSAT
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="South Africa",SABC Lehae [Geo-blocked]
 https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
+#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="South Korea",Arirang TV UN (1080p)
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="South Korea",JCN TV (1080p)
 https://jcnonair-1108.acs.wecandeo.com/ms/3162/1108/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="South Korea",Korean Song Channel (720p)
@@ -6400,6 +6404,8 @@ https://5e6cea03e25b6.streamlock.net/live/WTLHCW.stream/playlist.m3u8
 https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="United States",The Explorers (1080p)
 https://lte.wiseplayout.com/WiseM3U8_22/master.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelGuam.us" tvg-logo="" group-title="United States",The Filipino Channel Guam (1080p)
+https://tfcguam-abscbn-ono.amagi.tv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="United States",The First
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d486acc34ceb37d3c458a64/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=31789b15-8a7d-4ee8-8696-355fb8b5a8ee
 #EXTINF:-1 tvg-id="WFSUDT2.us" tvg-logo="" group-title="United States",The Florida Channel (480p)
@@ -7973,8 +7979,6 @@ https://5eff35271151c.streamlock.net:1936/8002/8002/playlist.m3u8
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-logo="" group-title="Undefined",Arirang Radio (720p)
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="Undefined",Arirang TV UN (1080p)
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AriseNews.uk" tvg-logo="" group-title="Undefined",Arise News (576p)
 https://liveedge-arisenews.visioncdn.com/live-hls/arisenews/arisenews/arisenews_web/master.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de" tvg-logo="" group-title="Undefined",Aristo TV (360p)
@@ -12370,8 +12374,6 @@ https://593aed234297b.streamlock.net/gotvsjoerd/gotvsjoerd/playlist.m3u8
 https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Goa365.in" tvg-logo="" group-title="Undefined",Goa365 (720p)
 https://asia.mslivestream.net/mslive/f9fe659e19d111baf97526ad526b55b4.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="GODTVAfrica.za" tvg-logo="" group-title="Undefined",GOD TV Africa (576p)
-https://webstreaming.viewmedia.tv/web_006/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="GoienaEus.es" tvg-logo="" group-title="Undefined",Goiena Eus (720p)
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 #EXTINF:-1 tvg-id="GoierriIrratiTelebista.es" tvg-logo="" group-title="Undefined",Goierri Irrati Telebista (720p)
@@ -20347,8 +20349,6 @@ https://live-hochanda.simplestreamcdn.com/hochanda/live.m3u8
 https://studio71-craftistry-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-logo="" group-title="Undefined",The Design Network
 https://thedesignnetwork-tdn-6-ca.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheFilipinoChannelGuam.us" tvg-logo="" group-title="Undefined",The Filipino Channel Guam (1080p)
-https://tfcguam-abscbn-ono.amagi.tv/index.m3u8
 #EXTINF:-1 tvg-id="TheFilmDetective.us" tvg-logo="" group-title="Undefined",The Film Detective
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01201-cinedigmenterta-filmdetective-cineverse/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFirstTV.us" tvg-logo="" group-title="Undefined",The First (1080p)

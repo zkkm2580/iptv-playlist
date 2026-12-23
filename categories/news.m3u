@@ -272,8 +272,6 @@ https://edge02.odtv.az/o7/arb24/playlist.m3u8
 https://live.argusnews.in/hls/argustv.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr" tvg-logo="" group-title="General;News",Arirang
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="News",Arirang TV UN (1080p)
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AriseNews.uk" tvg-logo="" group-title="News",Arise News (576p)
 https://liveedge-arisenews.visioncdn.com/live-hls/arisenews/arisenews/arisenews_web/master.m3u8
 #EXTINF:-1 tvg-id="AsahiShimbunDigital.jp" tvg-logo="" group-title="News",Asahi Shimbun Digital (1080p) [Not 24/7]

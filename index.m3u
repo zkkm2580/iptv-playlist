@@ -1630,7 +1630,7 @@ https://5eff35271151c.streamlock.net:1936/8002/8002/playlist.m3u8
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-logo="" group-title="General",Arirang Radio (720p)
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="News",Arirang TV UN (1080p)
+#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="Undefined",Arirang TV UN (1080p)
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AriseNews.uk" tvg-logo="" group-title="News",Arise News (576p)
 https://liveedge-arisenews.visioncdn.com/live-hls/arisenews/arisenews/arisenews_web/master.m3u8
@@ -7483,7 +7483,7 @@ https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648
 https://asia.mslivestream.net/mslive/f9fe659e19d111baf97526ad526b55b4.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Goal TV (1080p)
 https://lte.wiseplayout.com/WiseM3U8_1/master.m3u8
-#EXTINF:-1 tvg-id="GODTVAfrica.za" tvg-logo="" group-title="Religious",GOD TV Africa (576p)
+#EXTINF:-1 tvg-id="GODTVAfrica.za" tvg-logo="" group-title="Undefined",GOD TV Africa (576p)
 https://webstreaming.viewmedia.tv/web_006/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KPCBDT1.us" tvg-logo="" group-title="Undefined",God's Learning Channel (480p)
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
