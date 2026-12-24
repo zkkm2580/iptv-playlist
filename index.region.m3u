@@ -8558,6 +8558,8 @@ http://yslk.chinashadt.com:1635/live/stream:di1.stream/playlist.m3u8
 http://yslk.chinashadt.com:1635/live/stream:di2.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="East Asia",龙岩综合 (540p)
 http://stream.lytv.net.cn/2/sd/live.m3u8
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="Europe",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="324.es" tvg-logo="" group-title="Europe",3/24 (1080p)
 https://directes-tv-int.ccma.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Europe" user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML,like Gecko) Mobile/15E148",5 ԹԻՎԻ ՊԼՅՈՒՍ (480p) [Not 24/7]
@@ -11201,6 +11203,8 @@ http://ott-cdn.ucom.am/s3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Europe" user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML,like Gecko) Mobile/15E148",ԼԱՎՖՀԱՔ (480p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML,like Gecko) Mobile/15E148
 http://ott-cdn.ucom.am/s48/index.m3u8
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="Europe, the Middle East and Africa",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="2MInternational.ma" tvg-logo="" group-title="Europe, the Middle East and Africa",2M Monde (360p)
 https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
 #EXTINF:-1 tvg-id="324.es" tvg-logo="" group-title="Europe, the Middle East and Africa",3/24 (1080p)
@@ -13963,6 +13967,8 @@ http://ott-cdn.ucom.am/s3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Europe, the Middle East and Africa" user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML,like Gecko) Mobile/15E148",ԼԱՎՖՀԱՔ (480p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML,like Gecko) Mobile/15E148
 http://ott-cdn.ucom.am/s48/index.m3u8
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="European Union",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="324.es" tvg-logo="" group-title="European Union",3/24 (1080p)
 https://directes-tv-int.ccma.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="12tv.es" tvg-logo="" group-title="European Union",12tv
@@ -21934,6 +21940,8 @@ https://d3p8ecnk6t4t73.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 https://ythls.armelin.one/channel/UCon2a9opDXmI-i3Be6PYBQA.m3u8
 #EXTINF:-1 tvg-id="UNIANTV.ua" tvg-logo="" group-title="Northern America",УНІАН (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCKCVeAihEfJr-pGH7B73Wyg.m3u8
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="Northern Europe",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="AzerbaijanNewsTV.se" tvg-logo="" group-title="Northern Europe",Azerbaijan News TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Northern Europe",Gusto TV
@@ -22846,6 +22854,8 @@ https://delivery.upictv.co.bw/NOW-TV-DNL/index.m3u8
 https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Nations",00s Replay
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62ba60f059624e000781c436/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c25e430-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1b7de8e4-d114-4438-b098-6f7aee77b4be
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="United Nations",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="2MInternational.ma" tvg-logo="" group-title="United Nations",2M Monde (360p)
 https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
 #EXTINF:-1 tvg-id="324.es" tvg-logo="" group-title="United Nations",3/24 (1080p)
@@ -31670,6 +31680,8 @@ https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls
 https://zylo-screamin-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-screamin-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Worldwide",00s Replay
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62ba60f059624e000781c436/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c25e430-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1b7de8e4-d114-4438-b098-6f7aee77b4be
+#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="Worldwide",1+2
+http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="2MInternational.ma" tvg-logo="" group-title="Worldwide",2M Monde (360p)
 https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
 #EXTINF:-1 tvg-id="324.es" tvg-logo="" group-title="Worldwide",3/24 (1080p)
@@ -38413,8 +38425,6 @@ http://yslk.chinashadt.com:1635/live/stream:di2.stream/playlist.m3u8
 http://stream.lytv.net.cn/2/sd/live.m3u8
 #EXTINF:-1 tvg-id="1Plus1.ua" tvg-logo="" group-title="Undefined",1+1 (1080p)
 https://ythls.armelin.one/channel/UCVEaAWKfv7fE1c-ZuBs7TKQ.m3u8
-#EXTINF:-1 tvg-id="1Plus2.lv" tvg-logo="" group-title="Undefined",1+2
-http://89.254.128.5:22280/1_2/mono.m3u8
 #EXTINF:-1 tvg-id="123tv.de" tvg-logo="" group-title="Undefined",1-2-3 TV (270p)
 https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 tvg-id="1AlmereTV.nl" tvg-logo="" group-title="Undefined",1Almere TV (720p)
