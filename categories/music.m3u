@@ -1062,6 +1062,8 @@ http://190.60.42.86:8000/play/a02x/index.m3u8
 https://canal.mediaserver.com.co/live/telemusica.m3u8
 #EXTINF:-1 tvg-id="TeleMusikSenegal.sn" tvg-logo="" group-title="Music",TeleMusik Sénégal (720p)
 https://58c04fb1d143f.streamlock.net/rezopropartner_1/rezopropartner_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleritmo.mx" tvg-logo="" group-title="Music",Teleritmo (720p) [Not 24/7]
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="TerranovaTelevision.cl" tvg-logo="" group-title="Music",Terranova Televisión (810p)
 https://5ff3d9babae13.streamlock.net/gtryhpwpwe/gtryhpwpwe/playlist.m3u8
 #EXTINF:-1 tvg-id="TezaurTV.ro" tvg-logo="" group-title="Music",Tezaur TV (576p) [Not 24/7]
