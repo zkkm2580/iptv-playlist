@@ -2128,6 +2128,8 @@ https://tv.portalexpress.es:3175/hybrid/play.m3u8
 https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
 #EXTINF:-1 tvg-id="RadyoBandidoTV.ph" tvg-logo="" group-title="Entertainment",Radyo Bandido TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC1f5yN0Hdibzm3JqqUswKvA.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-logo="" group-title="Entertainment",Rai Premium (576p) [Geo-blocked]
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992
 #EXTINF:-1 tvg-id="RanTVIsrael.il" tvg-logo="" group-title="Entertainment",Ran TV Israel (720p)
 https://streaminglive.co.il:3730/live/raniamranilive.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co" tvg-logo="" group-title="Entertainment",RCN Mas
@@ -5644,6 +5646,8 @@ https://streamer.zapitv.com/ptv-linarez/index.m3u8
 https://streamer.zapitv.com/PTV-malaga/index.m3u8
 #EXTINF:-1 tvg-id="PTVSevilla.es" tvg-logo="" group-title="General",PTV Sevilla (1080p)
 https://streamer.zapitv.com/PTV_sevilla/index.m3u8
+#EXTINF:-1 tvg-id="PTVGlobal.pk" tvg-logo="" group-title="General",PTV World (720p) [Not 24/7]
+https://ythls.armelin.one/channel/UCj-e7yp2_-qE-TPritppZGQ.m3u8
 #EXTINF:-1 tvg-id="PuissanceTV.fr" tvg-logo="" group-title="General",Puissance Télévision (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCxSUslP_JMH3Bb50oXd1Nnw.m3u8
 #EXTINF:-1 tvg-id="Punt3.es" tvg-logo="" group-title="General",Punt 3 Vall Uixó (1080p)
@@ -6355,6 +6359,8 @@ https://videostream.shockmedia.com.ar:19360/canal4telecondor/canal4telecondor.m3
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="General",Telefe (720p) [Geo-blocked]
 https://telefe.com/Api/Videos/GetSourceUrl/694564/0/HLS?.m3u8=
+#EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="General",Telefe Internacional (720p) [Not 24/7]
+https://siloh-mcdn.plutotv.net/lilo/production/TelefePluto/master.m3u8
 #EXTINF:-1 tvg-id="Telefuturo.do" tvg-logo="" group-title="General",Telefuturo (1080p)
 https://ss9.domint.net:3054/tf_str/telefuturo/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleganes.es" tvg-logo="" group-title="General",Teleganés (720p)
@@ -12493,8 +12499,6 @@ https://tv.aliman.id/aliman/live.m3u8
 https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMahdiTV.us" tvg-logo="" group-title="Religious",Al-MahdiTV (1080p)
 https://stream.al-mahdi.tv/hls/1234.m3u8
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr" tvg-logo="" group-title="Religious",Al-Zahra TV Turkic (720p) [Not 24/7]
-https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceTV.mx" tvg-logo="" group-title="Religious",Alcance TV (720p)
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AlerthAlnabawiChannel.jo" tvg-logo="" group-title="Religious",Alerth Alnabawi Channel (576p)
@@ -13090,12 +13094,6 @@ https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
 https://ythls.armelin.one/channel/UCiE5ev_voWCwuIKfc0k2hOA.m3u8
 #EXTINF:-1 tvg-id="ImamAsrTV.iq" tvg-logo="" group-title="Religious",Imam Asr TV (720p)
 https://iptv.imamasrtv.com/asrfa/playlist.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-logo="" group-title="Religious",Imam Hussein TV 2 (1080p) [Not 24/7]
-https://live.imamhossaintv.com/live/ih2.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-logo="" group-title="Religious",Imam Hussein TV 3 (1080p) [Not 24/7]
-https://live.imamhossaintv.com/live/ih3.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq" tvg-logo="" group-title="Religious",Imam Hussein TV 4 (1080p) [Not 24/7]
-https://live.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV5.iq" tvg-logo="" group-title="Religious",Imam Hussein TV 5 (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/alzahra/alzahra_hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq" tvg-logo="" group-title="Religious",Imam Hussein TV 6 (1080p) [Not 24/7]
@@ -15359,6 +15357,8 @@ https://edge.taghtia.com/sa/12.m3u8
 https://edge.taghtia.com/sa/17.m3u8
 #EXTINF:-1 tvg-id="AlNaeemTV.iq" tvg-logo="" group-title="Undefined",Al-Naeem TV (576p)
 https://nl2.livekadeh.com/hls2/alnaeem.m3u8
+#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr" tvg-logo="" group-title="Undefined",Al-Zahra TV Turkic (720p) [Not 24/7]
+https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlauTV.kz" tvg-logo="" group-title="Undefined",Alau TV (576p)
 https://otv.wotom.net/alau/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Alcarrizos TV (720p)
@@ -17817,6 +17817,12 @@ https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/61fbd3f0733df400076c9
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-logo="" group-title="Undefined",Imam Hussein TV 1 (1080p) [Not 24/7]
 https://live.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-logo="" group-title="Undefined",Imam Hussein TV 2 (1080p) [Not 24/7]
+https://live.imamhossaintv.com/live/ih2.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-logo="" group-title="Undefined",Imam Hussein TV 3 (1080p) [Not 24/7]
+https://live.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV4.iq" tvg-logo="" group-title="Undefined",Imam Hussein TV 4 (1080p) [Not 24/7]
+https://live.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Iman TV (480p)
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
 #EXTINF:-1 tvg-id="ImasTV.es" tvg-logo="" group-title="Undefined",Imás TV (1080p) [Not 24/7]
@@ -19819,8 +19825,6 @@ https://raw.githubusercontent.com/azgaresncf/strm2hls/main/streams/PTV.m3u8
 https://ythls.armelin.one/channel/UCKMXh66UdpueUyQLQIqZSyg.m3u8
 #EXTINF:-1 tvg-id="PTVHome.pk" tvg-logo="" group-title="Undefined",PTV Home (1080p)
 https://ythls.armelin.one/channel/UCMfwlaPLGMn44BKvHv15yzA.m3u8
-#EXTINF:-1 tvg-id="PTVGlobal.pk" tvg-logo="" group-title="Undefined",PTV World (720p) [Not 24/7]
-https://ythls.armelin.one/channel/UCj-e7yp2_-qE-TPritppZGQ.m3u8
 #EXTINF:-1 tvg-id="PuconTV.cl" tvg-logo="" group-title="Undefined",Pucón TV (1080p) [Not 24/7]
 https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PujaTVAceh.id" tvg-logo="" group-title="Undefined",Puja TV Aceh (1080p) [Not 24/7]
@@ -20015,8 +20019,6 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
 http://210.210.155.69/s/s63/S4/mnf.m3u8
 #EXTINF:-1 tvg-id="RaiItaliaAsia.it" tvg-logo="" group-title="Undefined",RAI Italia Asia (576p)
 http://210.210.155.37/x6bnqe/s/s63/index2.m3u8
-#EXTINF:-1 tvg-id="RaiPremium.it" tvg-logo="" group-title="Undefined",Rai Premium (576p) [Geo-blocked]
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Rai Sport 2
 http://originstream12.rai.it/italy/raisport2_1200/master.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-logo="" group-title="Undefined",Rai Storia (576p) [Geo-blocked]
@@ -21446,8 +21448,6 @@ https://stmvideo2.livecastv.com/telediario/telediario/playlist.m3u8
 https://videohd.live:19360/8020/8020.m3u8
 #EXTINF:-1 tvg-id="TelefeCordoba.ar" tvg-logo="" group-title="Undefined",Telefe Córdoba (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC3OQ66wEJaOPHK25IBdWR_g.m3u8
-#EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="Undefined",Telefe Internacional (720p) [Not 24/7]
-https://siloh-mcdn.plutotv.net/lilo/production/TelefePluto/master.m3u8
 #EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="" group-title="Undefined",Telefe Rosario (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCPr0HEFKN8wtDIfcPsVB10Q.m3u8
 #EXTINF:-1 tvg-id="TelefeSalta.ar" tvg-logo="" group-title="Undefined",Telefe Salta (1080p) [Not 24/7]

@@ -3103,6 +3103,8 @@ https://streamer.zapitv.com/ptv-linarez/index.m3u8
 https://streamer.zapitv.com/PTV-malaga/index.m3u8
 #EXTINF:-1 tvg-id="PTVSevilla.es" tvg-logo="" group-title="General",PTV Sevilla (1080p)
 https://streamer.zapitv.com/PTV_sevilla/index.m3u8
+#EXTINF:-1 tvg-id="PTVGlobal.pk" tvg-logo="" group-title="General",PTV World (720p) [Not 24/7]
+https://ythls.armelin.one/channel/UCj-e7yp2_-qE-TPritppZGQ.m3u8
 #EXTINF:-1 tvg-id="PuissanceTV.fr" tvg-logo="" group-title="General",Puissance Télévision (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCxSUslP_JMH3Bb50oXd1Nnw.m3u8
 #EXTINF:-1 tvg-id="Punt3.es" tvg-logo="" group-title="General",Punt 3 Vall Uixó (1080p)
@@ -3814,6 +3816,8 @@ https://videostream.shockmedia.com.ar:19360/canal4telecondor/canal4telecondor.m3
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="" group-title="General",Telefe (720p) [Geo-blocked]
 https://telefe.com/Api/Videos/GetSourceUrl/694564/0/HLS?.m3u8=
+#EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="General",Telefe Internacional (720p) [Not 24/7]
+https://siloh-mcdn.plutotv.net/lilo/production/TelefePluto/master.m3u8
 #EXTINF:-1 tvg-id="Telefuturo.do" tvg-logo="" group-title="General",Telefuturo (1080p)
 https://ss9.domint.net:3054/tf_str/telefuturo/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleganes.es" tvg-logo="" group-title="General",Teleganés (720p)
