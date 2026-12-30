@@ -6108,8 +6108,6 @@ https://cdn-unified-hls.streamspot.com/ingest1/6ec6f5ba47/playlist.m3u8?origin=1
 https://tvsw2-hls.secdn.net/tvsw2-chorigin/play/prod-2cb201942c94460d9356b2c138272263/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyeXIII.us" tvg-logo="" group-title="General",Skye Community Media Center 13 (Waterbury CT) (1080p)
 https://stream.mux.com/j01Cei1gJ8Q2b4q02MplrfJK5ggnVsMv58BdsEaICZImQ.m3u8
-#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-logo="" group-title="General",Sleutelstad TV (720p)
-https://58c04fb1d143f.streamlock.net/sleutelstad/sleutelstad/playlist.m3u8
 #EXTINF:-1 tvg-id="SmartTV.ro" tvg-logo="" group-title="General",Smart TV (720p)
 https://stream-aleph.m.ro/Aleph/ngrp:Smartv.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="SmashTV.mt" tvg-logo="" group-title="General",Smash TV [Geo-blocked]
@@ -9923,6 +9921,8 @@ https://stream-33.mazana.tv/slagr2.m3u
 https://stream-6.mazana.tv/slagr.m3u
 #EXTINF:-1 tvg-id="SlagerPremium.cz" tvg-logo="" group-title="Music",Šláger Premium (1080p)
 https://stream-15.mazana.tv/slagrpremium.m3u
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-logo="" group-title="Music",Sleutelstad TV (720p)
+https://58c04fb1d143f.streamlock.net/sleutelstad/sleutelstad/playlist.m3u8
 #EXTINF:-1 tvg-id="SolMusica.es" tvg-logo="" group-title="Music",Sol Música (720p)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 #EXTINF:-1 tvg-id="SoloBailalo.cl" tvg-logo="" group-title="Music",SoloBáilalo (480p)
@@ -11833,6 +11833,8 @@ https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 #EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-logo="" group-title="News",Sky News Extra 3 (1080p)
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-logo="" group-title="News",Sleutelstad TV (720p)
+https://58c04fb1d143f.streamlock.net/sleutelstad/sleutelstad/playlist.m3u8
 #EXTINF:-1 tvg-id="SNNTV.ir" tvg-logo="" group-title="News",SNN TV (720p) [Not 24/7]
 https://live2.snn.ir/hls/snn.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru" tvg-logo="" group-title="News",Sochi 24 HD
