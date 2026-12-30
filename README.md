@@ -65,14 +65,14 @@ Same thing, but split up into separate files:
     <tr><td>Education</td><td align="right">164</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/education.m3u</code></td></tr>
     <tr><td>Entertainment</td><td align="right">530</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/entertainment.m3u</code></td></tr>
     <tr><td>Family</td><td align="right">37</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/family.m3u</code></td></tr>
-    <tr><td>General</td><td align="right">2441</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/general.m3u</code></td></tr>
+    <tr><td>General</td><td align="right">2440</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/general.m3u</code></td></tr>
     <tr><td>Interactive</td><td align="right">0</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/interactive.m3u</code></td></tr>
     <tr><td>Kids</td><td align="right">183</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/kids.m3u</code></td></tr>
     <tr><td>Legislative</td><td align="right">207</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/legislative.m3u</code></td></tr>
     <tr><td>Lifestyle</td><td align="right">87</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Movies</td><td align="right">224</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/movies.m3u</code></td></tr>
-    <tr><td>Music</td><td align="right">650</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/music.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">954</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/news.m3u</code></td></tr>
+    <tr><td>Music</td><td align="right">651</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/music.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">955</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/news.m3u</code></td></tr>
     <tr><td>Outdoor</td><td align="right">49</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/outdoor.m3u</code></td></tr>
     <tr><td>Public</td><td align="right">34</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/public.m3u</code></td></tr>
     <tr><td>Relax</td><td align="right">4</td><td nowrap><code>https://zkkm2580.github.io/iptv-playlist/categories/relax.m3u</code></td></tr>
